@@ -1,0 +1,1 @@
+console.log("every problem has solution");
